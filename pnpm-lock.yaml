@@ -42,8 +42,8 @@ importers:
         specifier: ^0.5.3
         version: 0.5.3
       dsh-mnemon:
-        specifier: ^0.5.59
-        version: 0.5.59
+        specifier: ^0.5.60
+        version: 0.5.60
       dsh-openviking-service:
         specifier: workspace:*
         version: link:packages/openviking-service
@@ -648,6 +648,7 @@ packages:
   dsh-free-search@0.9.96:
     resolution: {integrity: sha512-KuI71b4K8cQJiDKjco6BfglOdL+44fS+Z73yUGYY6jtwTXNZ1yaOO+pLUwkzGFmH2vK0WgY2tXmo9kxvhLjS7g==}
     engines: {dsh: '>=0.2.1-rc.2 <0.4.0-0', node: '>=20'}
+    deprecated: 'Duplicate position number in each fallback-chain row: every row shows the old static index next to the editable one, so two numbers appear. Fixed in the next version. / 回退链每行显示两个位置数字（旧静态序号与可编辑输入框并存）。请升级到下一个版本。'
     hasBin: true
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.1
@@ -840,8 +841,8 @@ packages:
       '@deepseek-ai/cordis': ^4.0.1
       dsh-mnemon: ^0.5.17
 
-  dsh-mnemon@0.5.59:
-    resolution: {integrity: sha512-5FMN6msgETqXQjOmInegCLP8FOYq2I/salMahUeAayDT//r9T/4CCeQ8kDV5URg4PPGej83Hsq4f7NK6xVhVZQ==}
+  dsh-mnemon@0.5.60:
+    resolution: {integrity: sha512-TesvV6PP8eEgAXelX9s9CMV9Ppu9QEnHiRfDjjYzgF/PziquNvwg2DxzFmNeLIQ7SyZsfTjLG5KCJ8mQZbNRTw==}
     engines: {dsh: '>=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0', node: '>=20'}
     hasBin: true
     peerDependencies:
@@ -1828,104 +1829,104 @@ snapshots:
 
   dsh-mermaid@0.5.3: {}
 
-  dsh-mnemon-provider-byterover@0.5.9(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.59)):
+  dsh-mnemon-provider-byterover@0.5.9(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60)):
     dependencies:
-      dsh-mnemon-source-memory-spaces: 0.5.37(dsh-mnemon@0.5.59)
+      dsh-mnemon-source-memory-spaces: 0.5.37(dsh-mnemon@0.5.60)
 
-  dsh-mnemon-provider-hindsight@0.5.8(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.59)):
+  dsh-mnemon-provider-hindsight@0.5.8(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60)):
     dependencies:
-      dsh-mnemon-source-memory-spaces: 0.5.37(dsh-mnemon@0.5.59)
+      dsh-mnemon-source-memory-spaces: 0.5.37(dsh-mnemon@0.5.60)
 
-  dsh-mnemon-provider-holographic@0.5.9(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.59)):
+  dsh-mnemon-provider-holographic@0.5.9(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60)):
     dependencies:
-      dsh-mnemon-source-memory-spaces: 0.5.37(dsh-mnemon@0.5.59)
+      dsh-mnemon-source-memory-spaces: 0.5.37(dsh-mnemon@0.5.60)
 
-  dsh-mnemon-provider-honcho@0.5.6(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.59)):
+  dsh-mnemon-provider-honcho@0.5.6(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60)):
     dependencies:
-      dsh-mnemon-source-memory-spaces: 0.5.37(dsh-mnemon@0.5.59)
+      dsh-mnemon-source-memory-spaces: 0.5.37(dsh-mnemon@0.5.60)
 
-  dsh-mnemon-provider-mem0@0.5.6(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.59)):
+  dsh-mnemon-provider-mem0@0.5.6(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60)):
     dependencies:
-      dsh-mnemon-source-memory-spaces: 0.5.37(dsh-mnemon@0.5.59)
+      dsh-mnemon-source-memory-spaces: 0.5.37(dsh-mnemon@0.5.60)
 
-  dsh-mnemon-provider-mnemon-native@0.5.12(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.59)):
+  dsh-mnemon-provider-mnemon-native@0.5.12(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60)):
     dependencies:
-      dsh-mnemon-source-memory-spaces: 0.5.37(dsh-mnemon@0.5.59)
+      dsh-mnemon-source-memory-spaces: 0.5.37(dsh-mnemon@0.5.60)
 
-  dsh-mnemon-provider-openviking@0.5.12(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.59)):
+  dsh-mnemon-provider-openviking@0.5.12(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60)):
     dependencies:
-      dsh-mnemon-source-memory-spaces: 0.5.37(dsh-mnemon@0.5.59)
+      dsh-mnemon-source-memory-spaces: 0.5.37(dsh-mnemon@0.5.60)
 
-  dsh-mnemon-provider-retaindb@0.5.8(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.59)):
+  dsh-mnemon-provider-retaindb@0.5.8(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60)):
     dependencies:
-      dsh-mnemon-source-memory-spaces: 0.5.37(dsh-mnemon@0.5.59)
+      dsh-mnemon-source-memory-spaces: 0.5.37(dsh-mnemon@0.5.60)
 
-  dsh-mnemon-provider-supermemory@0.5.7(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.59)):
+  dsh-mnemon-provider-supermemory@0.5.7(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60)):
     dependencies:
-      dsh-mnemon-source-memory-spaces: 0.5.37(dsh-mnemon@0.5.59)
+      dsh-mnemon-source-memory-spaces: 0.5.37(dsh-mnemon@0.5.60)
 
-  dsh-mnemon-source-documents@0.6.8(dsh-mnemon@0.5.59):
+  dsh-mnemon-source-documents@0.6.8(dsh-mnemon@0.5.60):
     dependencies:
       '@deepseek-ai/schemastery': 3.19.0
-      dsh-mnemon: 0.5.59
+      dsh-mnemon: 0.5.60
 
-  dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.59):
+  dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60):
     dependencies:
       '@deepseek-ai/schemastery': 3.19.0
-      dsh-mnemon: 0.5.59
+      dsh-mnemon: 0.5.60
 
-  dsh-mnemon-source-runtime@0.5.28(dsh-mnemon@0.5.59):
+  dsh-mnemon-source-runtime@0.5.28(dsh-mnemon@0.5.60):
     dependencies:
       '@deepseek-ai/schemastery': 3.19.0
-      dsh-mnemon: 0.5.59
+      dsh-mnemon: 0.5.60
 
-  dsh-mnemon-source-skills@0.5.21(dsh-mnemon@0.5.59):
+  dsh-mnemon-source-skills@0.5.21(dsh-mnemon@0.5.60):
     dependencies:
-      dsh-mnemon: 0.5.59
+      dsh-mnemon: 0.5.60
       yaml: 2.9.1
 
-  dsh-mnemon-strategy-auto-capture@0.5.7(dsh-mnemon@0.5.59):
+  dsh-mnemon-strategy-auto-capture@0.5.7(dsh-mnemon@0.5.60):
     dependencies:
-      dsh-mnemon: 0.5.59
+      dsh-mnemon: 0.5.60
 
-  dsh-mnemon-strategy-default-three-tier@0.5.17(dsh-mnemon@0.5.59):
+  dsh-mnemon-strategy-default-three-tier@0.5.17(dsh-mnemon@0.5.60):
     dependencies:
-      dsh-mnemon: 0.5.59
+      dsh-mnemon: 0.5.60
 
-  dsh-mnemon-strategy-general@0.5.5(dsh-mnemon@0.5.59):
+  dsh-mnemon-strategy-general@0.5.5(dsh-mnemon@0.5.60):
     dependencies:
-      dsh-mnemon: 0.5.59
+      dsh-mnemon: 0.5.60
 
-  dsh-mnemon-strategy-light-context@0.5.8(dsh-mnemon@0.5.59):
+  dsh-mnemon-strategy-light-context@0.5.8(dsh-mnemon@0.5.60):
     dependencies:
-      dsh-mnemon: 0.5.59
+      dsh-mnemon: 0.5.60
 
-  dsh-mnemon-strategy-scoped@0.5.7(dsh-mnemon@0.5.59):
+  dsh-mnemon-strategy-scoped@0.5.7(dsh-mnemon@0.5.60):
     dependencies:
-      dsh-mnemon: 0.5.59
+      dsh-mnemon: 0.5.60
 
-  dsh-mnemon@0.5.59:
+  dsh-mnemon@0.5.60:
     dependencies:
       '@deepseek-ai/cosmokit': 1.9.0
       '@deepseek-ai/schemastery': 3.19.0
-      dsh-mnemon-provider-byterover: 0.5.9(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.59))
-      dsh-mnemon-provider-hindsight: 0.5.8(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.59))
-      dsh-mnemon-provider-holographic: 0.5.9(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.59))
-      dsh-mnemon-provider-honcho: 0.5.6(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.59))
-      dsh-mnemon-provider-mem0: 0.5.6(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.59))
-      dsh-mnemon-provider-mnemon-native: 0.5.12(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.59))
-      dsh-mnemon-provider-openviking: 0.5.12(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.59))
-      dsh-mnemon-provider-retaindb: 0.5.8(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.59))
-      dsh-mnemon-provider-supermemory: 0.5.7(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.59))
-      dsh-mnemon-source-documents: 0.6.8(dsh-mnemon@0.5.59)
-      dsh-mnemon-source-memory-spaces: 0.5.37(dsh-mnemon@0.5.59)
-      dsh-mnemon-source-runtime: 0.5.28(dsh-mnemon@0.5.59)
-      dsh-mnemon-source-skills: 0.5.21(dsh-mnemon@0.5.59)
-      dsh-mnemon-strategy-auto-capture: 0.5.7(dsh-mnemon@0.5.59)
-      dsh-mnemon-strategy-default-three-tier: 0.5.17(dsh-mnemon@0.5.59)
-      dsh-mnemon-strategy-general: 0.5.5(dsh-mnemon@0.5.59)
-      dsh-mnemon-strategy-light-context: 0.5.8(dsh-mnemon@0.5.59)
-      dsh-mnemon-strategy-scoped: 0.5.7(dsh-mnemon@0.5.59)
+      dsh-mnemon-provider-byterover: 0.5.9(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60))
+      dsh-mnemon-provider-hindsight: 0.5.8(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60))
+      dsh-mnemon-provider-holographic: 0.5.9(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60))
+      dsh-mnemon-provider-honcho: 0.5.6(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60))
+      dsh-mnemon-provider-mem0: 0.5.6(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60))
+      dsh-mnemon-provider-mnemon-native: 0.5.12(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60))
+      dsh-mnemon-provider-openviking: 0.5.12(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60))
+      dsh-mnemon-provider-retaindb: 0.5.8(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60))
+      dsh-mnemon-provider-supermemory: 0.5.7(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60))
+      dsh-mnemon-source-documents: 0.6.8(dsh-mnemon@0.5.60)
+      dsh-mnemon-source-memory-spaces: 0.5.37(dsh-mnemon@0.5.60)
+      dsh-mnemon-source-runtime: 0.5.28(dsh-mnemon@0.5.60)
+      dsh-mnemon-source-skills: 0.5.21(dsh-mnemon@0.5.60)
+      dsh-mnemon-strategy-auto-capture: 0.5.7(dsh-mnemon@0.5.60)
+      dsh-mnemon-strategy-default-three-tier: 0.5.17(dsh-mnemon@0.5.60)
+      dsh-mnemon-strategy-general: 0.5.5(dsh-mnemon@0.5.60)
+      dsh-mnemon-strategy-light-context: 0.5.8(dsh-mnemon@0.5.60)
+      dsh-mnemon-strategy-scoped: 0.5.7(dsh-mnemon@0.5.60)
       fflate: 0.8.3
       yaml: 2.9.1
       zod: 4.6.7
