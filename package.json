@@ -16,7 +16,7 @@
     "dsh-better-sidebar": "0.33.0",
     "dsh-complete-notify": "^0.6.2",
     "dsh-context": "^0.90.1",
-    "dsh-free-search": "^0.9.96",
+    "dsh-free-search": "^0.9.99",
     "dsh-llm-retry-settings": "github:Yiklek/dsh-llm-retry-settings",
     "dsh-mcp-panel": "github:Yiklek/dsh-mcp-panel#pkg",
     "dsh-mermaid": "^0.5.3",
@@ -26,7 +26,7 @@
     "dsh-rewind-plugin": "0.26.0",
     "dsh-slots-manager": "github:Yiklek/dsh-slots-manager#pkg",
     "dsh-univer-office": "^0.6.2",
-    "dshmarket": "^1.86.0",
+    "dshmarket": "^1.86.1",
     "yaml": "^2.9.1"
   },
   "dsh": {
