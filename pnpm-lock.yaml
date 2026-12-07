@@ -18,8 +18,8 @@ importers:
         specifier: ^1.2.0
         version: 1.2.0
       '@xmanrui/dsh-im':
-        specifier: ^5.11.0
-        version: 5.11.0(debug@4.4.3)
+        specifier: ^5.12.0
+        version: 5.12.0(debug@4.4.3)
       dsh-better-sidebar:
         specifier: 0.33.0
         version: 0.33.0(@deepseek-ai/schemastery@3.19.0)
@@ -27,11 +27,11 @@ importers:
         specifier: ^0.6.2
         version: 0.6.2
       dsh-context:
-        specifier: ^0.90.1
-        version: 0.90.1(@deepseek-ai/schemastery@3.19.0)
+        specifier: ^0.91.0
+        version: 0.91.0(@deepseek-ai/schemastery@3.19.0)
       dsh-free-search:
-        specifier: ^0.9.96
-        version: 0.9.96(@deepseek-ai/schemastery@3.19.0)
+        specifier: ^0.9.100
+        version: 0.9.100(@deepseek-ai/schemastery@3.19.0)
       dsh-llm-retry-settings:
         specifier: github:Yiklek/dsh-llm-retry-settings
         version: https://codeload.github.com/Yiklek/dsh-llm-retry-settings/tar.gz/d035a3cae47d362e2961e739e1fa6c857e5a4b1b
@@ -42,8 +42,8 @@ importers:
         specifier: ^0.5.3
         version: 0.5.3
       dsh-mnemon:
-        specifier: ^0.5.60
-        version: 0.5.60
+        specifier: ^0.5.62
+        version: 0.5.62
       dsh-openviking-service:
         specifier: workspace:*
         version: link:packages/openviking-service
@@ -60,8 +60,8 @@ importers:
         specifier: ^0.6.2
         version: 0.6.2(@deepseek-ai/schemastery@3.19.0)
       dshmarket:
-        specifier: ^1.86.0
-        version: 1.86.0(@deepseek-ai/schemastery@3.19.0)
+        specifier: ^1.86.1
+        version: 1.86.1(@deepseek-ai/schemastery@3.19.0)
       yaml:
         specifier: ^2.9.1
         version: 2.9.1
@@ -340,38 +340,38 @@ packages:
       silk-wasm:
         optional: true
 
-  '@tencent-qqmail/agently-cli-darwin-arm64@1.0.18':
-    resolution: {integrity: sha512-E0ZbTUNj6d28yA+bWQmQSOi5AWjDrP9jPmEDtQBnAzMaNwyl8Hc5oIS+Oczx/1Z7941XVwLBvs8pi7N/9D1Veg==}
+  '@tencent-qqmail/agently-cli-darwin-arm64@1.0.19':
+    resolution: {integrity: sha512-LDattNmiIrBg1tBDegXxCBXp7aLwsZUdFS3w7CM/tisoqOFgwzUSVKomrznq+n7Xb1s9p8fYvBG+e/gOtI+caA==}
     cpu: [arm64]
     os: [darwin]
 
-  '@tencent-qqmail/agently-cli-darwin-x64@1.0.18':
-    resolution: {integrity: sha512-Z/SWqEUGy6in3zXl8VKckLy+MvsK0D9JhmBvQOkkGMw7lcw4lMxxmKuSXeH1A3ILhxlWaIBvuJ8Y70XLssZGMw==}
+  '@tencent-qqmail/agently-cli-darwin-x64@1.0.19':
+    resolution: {integrity: sha512-H1moZc7RZI3w64zn9zkZ//k+l9idwy8W1XvLjXhVtug828NjtWKZD4XSdnvsEkTRyQIwHGxMPtpICcEJTjeueA==}
     cpu: [x64]
     os: [darwin]
 
-  '@tencent-qqmail/agently-cli-linux-arm64@1.0.18':
-    resolution: {integrity: sha512-RFc3un1wk4S2e64mqniAeNxBNnnFNW1+JnFntw3sEdxE5l2Uj8lbbi5kuunnZ9aEPj+tfdsshdb5Rl8qfTBvog==}
+  '@tencent-qqmail/agently-cli-linux-arm64@1.0.19':
+    resolution: {integrity: sha512-+CaOoO+dbo/KjkGNVLV6RpuX1HaQ633Bz4xQQ5Vahn2l5a7aeiKWfqUKSvOS7OntrQsppyJ7McD/OjijudLdvQ==}
     cpu: [arm64]
     os: [linux]
 
-  '@tencent-qqmail/agently-cli-linux-x64@1.0.18':
-    resolution: {integrity: sha512-6+5aBFFoPtscK3jafN1jZ/OK3f4HK0dAKdmHnja71O7BiTGRAGIUe6Ygd/ysiqouPXkvedZpVbLlHxoykNgpgA==}
+  '@tencent-qqmail/agently-cli-linux-x64@1.0.19':
+    resolution: {integrity: sha512-L1vJUJGPtu+/V+EVGa73kJFUt+CTuobGBrGKkoARJTheUwTUmjJcM5dV6jhu+BI5BKQdRvCVvSI5U9uoyNDX1Q==}
     cpu: [x64]
     os: [linux]
 
-  '@tencent-qqmail/agently-cli-win32-arm64@1.0.18':
-    resolution: {integrity: sha512-jy/N+h3rkJgo27FtfIf83H189dAyhtfnhrEtzREP7oPKsQT2dpOQWn2iy8wOKX0lDVHFyKiXAm5iRRzxc0mztw==}
+  '@tencent-qqmail/agently-cli-win32-arm64@1.0.19':
+    resolution: {integrity: sha512-h1jK2rJSGMFJYVMqNNJpF8DIEZiI6l3tqdfd0qvpRzFZhEPVSsl9sLgMKBlrlf2kuPQrtielBGZ228ZUf1K/mg==}
     cpu: [arm64]
     os: [win32]
 
-  '@tencent-qqmail/agently-cli-win32-x64@1.0.18':
-    resolution: {integrity: sha512-LNFFyWOm3lE53ux9jpxSdzhbjceUk0mIb2Q314y4mkWR0Q1lP2IFRPlDdwPqSmI0Y7MphuH6AwHQeAojzsfJmQ==}
+  '@tencent-qqmail/agently-cli-win32-x64@1.0.19':
+    resolution: {integrity: sha512-qwIKfkOlbomWsw/5nA2m5LN8XYskFzSowRM9U4A4i2Z+JmqQE/yNZQNYqyCe/3bBILGY4z6iMnYAMnZG9mYQMg==}
     cpu: [x64]
     os: [win32]
 
-  '@tencent-qqmail/agently-cli@1.0.18':
-    resolution: {integrity: sha512-z4Ps7+X6LWY5P8ZO1vU/sfbqLsaqDfeM4Kot1/UX98ZJuQ80HJMH9cVGghySZNgThiwRABhyh9TLDeG1fYAnFg==}
+  '@tencent-qqmail/agently-cli@1.0.19':
+    resolution: {integrity: sha512-mXb2F7/gXZtOc/fT1J1ZM3f9gyhgI24I3iGD7i1F8vjDR1ED1Fmf7/q+Q0QKGbfbj/90Idu2amTg+/TjJd4sNQ==}
     engines: {node: '>=16'}
     cpu: [x64, arm64]
     os: [darwin, linux, win32]
@@ -471,8 +471,8 @@ packages:
   '@wecom/aibot-node-sdk@1.0.7':
     resolution: {integrity: sha512-51w+sTqunry6GD3HFvmuh0gArMSJDFE418vyvR1wMJHj1N6DaFuGD3HuaY2fazZs3mb9FWeQFX3+vU5t0Qhwmw==}
 
-  '@xmanrui/dsh-im@5.11.0':
-    resolution: {integrity: sha512-iVEpOxSRMXvTjednyAfU1zqIcwUyFVOE83yZDzpI0yy0nmNKqWCO7IViG8OP3D+wRpEvuli81T/AXN7HfLXhcQ==}
+  '@xmanrui/dsh-im@5.12.0':
+    resolution: {integrity: sha512-Hica+fHIfBrWWx+O0AXYOQKx98/6nyQ/co55umBe3tHUNOd7cqBQMFKht3sYmE3aP1A+qZY57ggmlzhRLuRn9w==}
     engines: {node: '>=22.19'}
     hasBin: true
 
@@ -627,13 +627,13 @@ packages:
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.1
 
-  dsh-context@0.90.1:
-    resolution: {integrity: sha512-70eKTFiLJpZz64SoQQ/T1lsjTFNtHv3MLQ93+k7Z6KAFuZBMpkt/o3euyYfx2LXJTcAi9UGs3Ami/F606ZFkXA==}
-    engines: {dsh: '>=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.2.3-alpha.3', node: ^22.19.0 || >=24.0.0}
+  dsh-context@0.91.0:
+    resolution: {integrity: sha512-LI9dRG3ua0ZM/29cWzTWWLgrUzUYmdkuCgsUkvoCj+KExagPlz0XO9+zS6FAtbRM/ff1u/W8BiDImtsD0Q4xwg==}
+    engines: {dsh: '>=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.2.3-alpha.4', node: ^22.19.0 || >=24.0.0}
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.4 || >=4.0.6-alpha.2 <5.0.0
-      '@deepseek-ai/dsh-client-ui-primitives': '>=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.2.3-alpha.3'
-      '@deepseek-ai/dsh-session': '>=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.2.3-alpha.3'
+      '@deepseek-ai/dsh-client-ui-primitives': '>=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.2.3-alpha.4'
+      '@deepseek-ai/dsh-session': '>=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.2.3-alpha.4'
       '@deepseek-ai/schemastery': ^3.18.2 || >=3.18.6-alpha.2 <4.0.0
       react: ^18.3.1 || ^19.3.1
       react-dom: ^18.3.1 || ^19.3.1
@@ -645,10 +645,9 @@ packages:
       react-dom:
         optional: true
 
-  dsh-free-search@0.9.96:
-    resolution: {integrity: sha512-KuI71b4K8cQJiDKjco6BfglOdL+44fS+Z73yUGYY6jtwTXNZ1yaOO+pLUwkzGFmH2vK0WgY2tXmo9kxvhLjS7g==}
+  dsh-free-search@0.9.100:
+    resolution: {integrity: sha512-iQHhwkPhdBzhhTxZutoZbKXGG9mEdzNTFmlc1mGcdDYcw/QEOeOmIcgcuAP5OLgTlBBOG9DAlKFwnOWKGO3uoQ==}
     engines: {dsh: '>=0.2.1-rc.2 <0.4.0-0', node: '>=20'}
-    deprecated: 'Duplicate position number in each fallback-chain row: every row shows the old static index next to the editable one, so two numbers appear. Fixed in the next version. / 回退链每行显示两个位置数字（旧静态序号与可编辑输入框并存）。请升级到下一个版本。'
     hasBin: true
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.1
@@ -762,8 +761,8 @@ packages:
       '@deepseek-ai/cordis': ^4.0.1
       dsh-mnemon-source-memory-spaces: ^0.5.1
 
-  dsh-mnemon-source-documents@0.6.8:
-    resolution: {integrity: sha512-zW9IaBlPS8ME7W2FcT5ebQwWOBGlLozrDF8TWW+lAHhFqklCvbXan6fVfFaeC+p8okE6146igtKzZ5IQ60kv3w==}
+  dsh-mnemon-source-documents@0.6.9:
+    resolution: {integrity: sha512-0HXw1qC26NhVHkSlCzEtoCIJse6utdOnW/tDbOyqPxsgiUmTNQVeSdM++Ljpyuo/lKmq0LHHWMP6T/XWf9pkZQ==}
     engines: {node: '>=20'}
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.1
@@ -773,8 +772,8 @@ packages:
       react:
         optional: true
 
-  dsh-mnemon-source-memory-spaces@0.5.37:
-    resolution: {integrity: sha512-N8QXEYljKK+fqM62G3hqfCmn+6efHMvGqX9p8xLG5nUtibrQbQaB6GmX3mSvr1DoXMc/8MZX2KMvKZH88PCwWw==}
+  dsh-mnemon-source-memory-spaces@0.5.38:
+    resolution: {integrity: sha512-HilrroFh/VtEAhczuQIZDE2M4HP7LgRgkgMONDP4nVEHn9Qh2AKYf86fa/tdDF7430KuKOKhVfDhiK8/0nvx8w==}
     engines: {node: '>=20'}
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.1
@@ -841,8 +840,8 @@ packages:
       '@deepseek-ai/cordis': ^4.0.1
       dsh-mnemon: ^0.5.17
 
-  dsh-mnemon@0.5.60:
-    resolution: {integrity: sha512-TesvV6PP8eEgAXelX9s9CMV9Ppu9QEnHiRfDjjYzgF/PziquNvwg2DxzFmNeLIQ7SyZsfTjLG5KCJ8mQZbNRTw==}
+  dsh-mnemon@0.5.62:
+    resolution: {integrity: sha512-6NZiuVk98MlcsEPB8eM5FkG7W/Nx5N8oCVn+3S/X+nIuXBz/9ukcpCVMfNqEZcGjvdI1Fe8xnwmQa5LFZUBFRA==}
     engines: {dsh: '>=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0', node: '>=20'}
     hasBin: true
     peerDependencies:
@@ -950,8 +949,8 @@ packages:
       '@deepseek-ai/dsh-tools': ^0.2.0-rc.1 || ^0.2.1-rc.3 || ^0.2.2-rc.1
       '@deepseek-ai/schemastery': ^3.18.4
 
-  dshmarket@1.86.0:
-    resolution: {integrity: sha512-AxRtqA6VZGwan31+aT2bjZI5j1kOsCfIliIvpgcfnLYP/6kBoNNwtqgHjFGlLB/uGMaBxgBifFCt/j+jWmyOig==}
+  dshmarket@1.86.1:
+    resolution: {integrity: sha512-vKCuH26LlIkSeFHqYXUEJ25vKRyVBTzjVenS4ijZeLZRMkjpfzG78b44yLXAm0Nh58/xvDQbXThthBnvOZpjLA==}
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.1
       '@deepseek-ai/dsh-settings': ^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1 || ^0.2.2-rc.1
@@ -1093,8 +1092,8 @@ packages:
     resolution: {integrity: sha512-zymm5+u+sCsSWyD9qNaejV3DFvhCKclKdizYaJUuHA83RLjb7nSuGnddCHGv0hk+KY7BMAlsWeK4Ueg6EV6XQg==}
     engines: {node: '>=8'}
 
-  js-yaml@4.3.2:
-    resolution: {integrity: sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA==}
+  js-yaml@4.3.3:
+    resolution: {integrity: sha512-Ba8qCsNXxvfnGJyExbqwstn5IFwq8XC2HkzWmJasttDy0B+wDPhZ6CfwcSpSUcgjChic8VBPQG0yumFhofT0rQ==}
     hasBin: true
 
   leac@0.7.0:
@@ -1147,6 +1146,10 @@ packages:
 
   nodemailer@10.6.3:
     resolution: {integrity: sha512-Dv3Q5hYfKOhVzrs6NeJDJm29wurE9pgoVLu7u/o7yvyRQxh1TFTVMPmBtgAZA7SS3SP2nC3RcwMf7vgxlyc21g==}
+    engines: {node: '>=20.0.0'}
+
+  nodemailer@10.6.4:
+    resolution: {integrity: sha512-uyC6SAynzDI8ANWhtOHb0crABGYgcCGXDLaavYYIH/NqL8upzRfAL/SW8LXPPx93JVFAqKMV6TFTPTc1HfRvxQ==}
     engines: {node: '>=20.0.0'}
 
   on-exit-leak-free@2.1.2:
@@ -1309,8 +1312,8 @@ packages:
     resolution: {integrity: sha512-03KrMbjIFDWQR5RNPrSw3bd1r12JpyFQl9/yxjUbJtqkjmllqC5lFjZh6ujeuJCKr8EOQvRW872Oy/az+nLYxg==}
     engines: {node: '>=20.18.1'}
 
-  undici@7.30.3:
-    resolution: {integrity: sha512-Zlb+QdzEW3+j3Yt5GyAycC7nFHhrGQaZhK0C65WWslTvEh11sN3G5EkBkboFt+dcNZEGSFuK3XoDSq6YqmXo5Q==}
+  undici@7.30.5:
+    resolution: {integrity: sha512-i3Q7zyqV+qOwVSWUtILr0mXTQt0oUevFobbyCKiQ2MZKgYufbel4+RtdTcfvFt89g0kIaLkTzuYsNZNrUNnwHA==}
     engines: {node: '>=20.18.1'}
 
   webdriver-bidi-protocol@1.0.2:
@@ -1553,32 +1556,32 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@tencent-qqmail/agently-cli-darwin-arm64@1.0.18':
+  '@tencent-qqmail/agently-cli-darwin-arm64@1.0.19':
     optional: true
 
-  '@tencent-qqmail/agently-cli-darwin-x64@1.0.18':
+  '@tencent-qqmail/agently-cli-darwin-x64@1.0.19':
     optional: true
 
-  '@tencent-qqmail/agently-cli-linux-arm64@1.0.18':
+  '@tencent-qqmail/agently-cli-linux-arm64@1.0.19':
     optional: true
 
-  '@tencent-qqmail/agently-cli-linux-x64@1.0.18':
+  '@tencent-qqmail/agently-cli-linux-x64@1.0.19':
     optional: true
 
-  '@tencent-qqmail/agently-cli-win32-arm64@1.0.18':
+  '@tencent-qqmail/agently-cli-win32-arm64@1.0.19':
     optional: true
 
-  '@tencent-qqmail/agently-cli-win32-x64@1.0.18':
+  '@tencent-qqmail/agently-cli-win32-x64@1.0.19':
     optional: true
 
-  '@tencent-qqmail/agently-cli@1.0.18':
+  '@tencent-qqmail/agently-cli@1.0.19':
     optionalDependencies:
-      '@tencent-qqmail/agently-cli-darwin-arm64': 1.0.18
-      '@tencent-qqmail/agently-cli-darwin-x64': 1.0.18
-      '@tencent-qqmail/agently-cli-linux-arm64': 1.0.18
-      '@tencent-qqmail/agently-cli-linux-x64': 1.0.18
-      '@tencent-qqmail/agently-cli-win32-arm64': 1.0.18
-      '@tencent-qqmail/agently-cli-win32-x64': 1.0.18
+      '@tencent-qqmail/agently-cli-darwin-arm64': 1.0.19
+      '@tencent-qqmail/agently-cli-darwin-x64': 1.0.19
+      '@tencent-qqmail/agently-cli-linux-arm64': 1.0.19
+      '@tencent-qqmail/agently-cli-linux-x64': 1.0.19
+      '@tencent-qqmail/agently-cli-win32-arm64': 1.0.19
+      '@tencent-qqmail/agently-cli-win32-x64': 1.0.19
     optional: true
 
   '@tt-a1i/archify-dsh@1.2.0': {}
@@ -1658,7 +1661,7 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@xmanrui/dsh-im@5.11.0(debug@4.4.3)':
+  '@xmanrui/dsh-im@5.12.0(debug@4.4.3)':
     dependencies:
       '@matrix-org/olm': 3.2.15
       '@tencent-connect/qqbot-connector': 1.2.0
@@ -1667,11 +1670,11 @@ snapshots:
       dingtalk-stream: 2.1.4
       imapflow: 2.12.2
       mailparser: 3.15.2
-      nodemailer: 10.6.3
+      nodemailer: 10.6.4
       qrcode: 1.5.4
       undici: 7.30.1
     optionalDependencies:
-      '@tencent-qqmail/agently-cli': 1.0.18
+      '@tencent-qqmail/agently-cli': 1.0.19
       sharp: 0.35.5
     transitivePeerDependencies:
       - '@types/node'
@@ -1810,12 +1813,12 @@ snapshots:
 
   dsh-complete-notify@0.6.2: {}
 
-  dsh-context@0.90.1(@deepseek-ai/schemastery@3.19.0):
+  dsh-context@0.91.0(@deepseek-ai/schemastery@3.19.0):
     dependencies:
       '@deepseek-ai/schemastery': 3.19.0
       zod: 4.6.7
 
-  dsh-free-search@0.9.96(@deepseek-ai/schemastery@3.19.0):
+  dsh-free-search@0.9.100(@deepseek-ai/schemastery@3.19.0):
     optionalDependencies:
       '@deepseek-ai/schemastery': 3.19.0
 
@@ -1829,104 +1832,104 @@ snapshots:
 
   dsh-mermaid@0.5.3: {}
 
-  dsh-mnemon-provider-byterover@0.5.9(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60)):
+  dsh-mnemon-provider-byterover@0.5.9(dsh-mnemon-source-memory-spaces@0.5.38(dsh-mnemon@0.5.62)):
     dependencies:
-      dsh-mnemon-source-memory-spaces: 0.5.37(dsh-mnemon@0.5.60)
+      dsh-mnemon-source-memory-spaces: 0.5.38(dsh-mnemon@0.5.62)
 
-  dsh-mnemon-provider-hindsight@0.5.8(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60)):
+  dsh-mnemon-provider-hindsight@0.5.8(dsh-mnemon-source-memory-spaces@0.5.38(dsh-mnemon@0.5.62)):
     dependencies:
-      dsh-mnemon-source-memory-spaces: 0.5.37(dsh-mnemon@0.5.60)
+      dsh-mnemon-source-memory-spaces: 0.5.38(dsh-mnemon@0.5.62)
 
-  dsh-mnemon-provider-holographic@0.5.9(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60)):
+  dsh-mnemon-provider-holographic@0.5.9(dsh-mnemon-source-memory-spaces@0.5.38(dsh-mnemon@0.5.62)):
     dependencies:
-      dsh-mnemon-source-memory-spaces: 0.5.37(dsh-mnemon@0.5.60)
+      dsh-mnemon-source-memory-spaces: 0.5.38(dsh-mnemon@0.5.62)
 
-  dsh-mnemon-provider-honcho@0.5.6(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60)):
+  dsh-mnemon-provider-honcho@0.5.6(dsh-mnemon-source-memory-spaces@0.5.38(dsh-mnemon@0.5.62)):
     dependencies:
-      dsh-mnemon-source-memory-spaces: 0.5.37(dsh-mnemon@0.5.60)
+      dsh-mnemon-source-memory-spaces: 0.5.38(dsh-mnemon@0.5.62)
 
-  dsh-mnemon-provider-mem0@0.5.6(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60)):
+  dsh-mnemon-provider-mem0@0.5.6(dsh-mnemon-source-memory-spaces@0.5.38(dsh-mnemon@0.5.62)):
     dependencies:
-      dsh-mnemon-source-memory-spaces: 0.5.37(dsh-mnemon@0.5.60)
+      dsh-mnemon-source-memory-spaces: 0.5.38(dsh-mnemon@0.5.62)
 
-  dsh-mnemon-provider-mnemon-native@0.5.12(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60)):
+  dsh-mnemon-provider-mnemon-native@0.5.12(dsh-mnemon-source-memory-spaces@0.5.38(dsh-mnemon@0.5.62)):
     dependencies:
-      dsh-mnemon-source-memory-spaces: 0.5.37(dsh-mnemon@0.5.60)
+      dsh-mnemon-source-memory-spaces: 0.5.38(dsh-mnemon@0.5.62)
 
-  dsh-mnemon-provider-openviking@0.5.12(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60)):
+  dsh-mnemon-provider-openviking@0.5.12(dsh-mnemon-source-memory-spaces@0.5.38(dsh-mnemon@0.5.62)):
     dependencies:
-      dsh-mnemon-source-memory-spaces: 0.5.37(dsh-mnemon@0.5.60)
+      dsh-mnemon-source-memory-spaces: 0.5.38(dsh-mnemon@0.5.62)
 
-  dsh-mnemon-provider-retaindb@0.5.8(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60)):
+  dsh-mnemon-provider-retaindb@0.5.8(dsh-mnemon-source-memory-spaces@0.5.38(dsh-mnemon@0.5.62)):
     dependencies:
-      dsh-mnemon-source-memory-spaces: 0.5.37(dsh-mnemon@0.5.60)
+      dsh-mnemon-source-memory-spaces: 0.5.38(dsh-mnemon@0.5.62)
 
-  dsh-mnemon-provider-supermemory@0.5.7(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60)):
+  dsh-mnemon-provider-supermemory@0.5.7(dsh-mnemon-source-memory-spaces@0.5.38(dsh-mnemon@0.5.62)):
     dependencies:
-      dsh-mnemon-source-memory-spaces: 0.5.37(dsh-mnemon@0.5.60)
+      dsh-mnemon-source-memory-spaces: 0.5.38(dsh-mnemon@0.5.62)
 
-  dsh-mnemon-source-documents@0.6.8(dsh-mnemon@0.5.60):
+  dsh-mnemon-source-documents@0.6.9(dsh-mnemon@0.5.62):
     dependencies:
       '@deepseek-ai/schemastery': 3.19.0
-      dsh-mnemon: 0.5.60
+      dsh-mnemon: 0.5.62
 
-  dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60):
+  dsh-mnemon-source-memory-spaces@0.5.38(dsh-mnemon@0.5.62):
     dependencies:
       '@deepseek-ai/schemastery': 3.19.0
-      dsh-mnemon: 0.5.60
+      dsh-mnemon: 0.5.62
 
-  dsh-mnemon-source-runtime@0.5.28(dsh-mnemon@0.5.60):
+  dsh-mnemon-source-runtime@0.5.28(dsh-mnemon@0.5.62):
     dependencies:
       '@deepseek-ai/schemastery': 3.19.0
-      dsh-mnemon: 0.5.60
+      dsh-mnemon: 0.5.62
 
-  dsh-mnemon-source-skills@0.5.21(dsh-mnemon@0.5.60):
+  dsh-mnemon-source-skills@0.5.21(dsh-mnemon@0.5.62):
     dependencies:
-      dsh-mnemon: 0.5.60
+      dsh-mnemon: 0.5.62
       yaml: 2.9.1
 
-  dsh-mnemon-strategy-auto-capture@0.5.7(dsh-mnemon@0.5.60):
+  dsh-mnemon-strategy-auto-capture@0.5.7(dsh-mnemon@0.5.62):
     dependencies:
-      dsh-mnemon: 0.5.60
+      dsh-mnemon: 0.5.62
 
-  dsh-mnemon-strategy-default-three-tier@0.5.17(dsh-mnemon@0.5.60):
+  dsh-mnemon-strategy-default-three-tier@0.5.17(dsh-mnemon@0.5.62):
     dependencies:
-      dsh-mnemon: 0.5.60
+      dsh-mnemon: 0.5.62
 
-  dsh-mnemon-strategy-general@0.5.5(dsh-mnemon@0.5.60):
+  dsh-mnemon-strategy-general@0.5.5(dsh-mnemon@0.5.62):
     dependencies:
-      dsh-mnemon: 0.5.60
+      dsh-mnemon: 0.5.62
 
-  dsh-mnemon-strategy-light-context@0.5.8(dsh-mnemon@0.5.60):
+  dsh-mnemon-strategy-light-context@0.5.8(dsh-mnemon@0.5.62):
     dependencies:
-      dsh-mnemon: 0.5.60
+      dsh-mnemon: 0.5.62
 
-  dsh-mnemon-strategy-scoped@0.5.7(dsh-mnemon@0.5.60):
+  dsh-mnemon-strategy-scoped@0.5.7(dsh-mnemon@0.5.62):
     dependencies:
-      dsh-mnemon: 0.5.60
+      dsh-mnemon: 0.5.62
 
-  dsh-mnemon@0.5.60:
+  dsh-mnemon@0.5.62:
     dependencies:
       '@deepseek-ai/cosmokit': 1.9.0
       '@deepseek-ai/schemastery': 3.19.0
-      dsh-mnemon-provider-byterover: 0.5.9(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60))
-      dsh-mnemon-provider-hindsight: 0.5.8(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60))
-      dsh-mnemon-provider-holographic: 0.5.9(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60))
-      dsh-mnemon-provider-honcho: 0.5.6(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60))
-      dsh-mnemon-provider-mem0: 0.5.6(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60))
-      dsh-mnemon-provider-mnemon-native: 0.5.12(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60))
-      dsh-mnemon-provider-openviking: 0.5.12(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60))
-      dsh-mnemon-provider-retaindb: 0.5.8(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60))
-      dsh-mnemon-provider-supermemory: 0.5.7(dsh-mnemon-source-memory-spaces@0.5.37(dsh-mnemon@0.5.60))
-      dsh-mnemon-source-documents: 0.6.8(dsh-mnemon@0.5.60)
-      dsh-mnemon-source-memory-spaces: 0.5.37(dsh-mnemon@0.5.60)
-      dsh-mnemon-source-runtime: 0.5.28(dsh-mnemon@0.5.60)
-      dsh-mnemon-source-skills: 0.5.21(dsh-mnemon@0.5.60)
-      dsh-mnemon-strategy-auto-capture: 0.5.7(dsh-mnemon@0.5.60)
-      dsh-mnemon-strategy-default-three-tier: 0.5.17(dsh-mnemon@0.5.60)
-      dsh-mnemon-strategy-general: 0.5.5(dsh-mnemon@0.5.60)
-      dsh-mnemon-strategy-light-context: 0.5.8(dsh-mnemon@0.5.60)
-      dsh-mnemon-strategy-scoped: 0.5.7(dsh-mnemon@0.5.60)
+      dsh-mnemon-provider-byterover: 0.5.9(dsh-mnemon-source-memory-spaces@0.5.38(dsh-mnemon@0.5.62))
+      dsh-mnemon-provider-hindsight: 0.5.8(dsh-mnemon-source-memory-spaces@0.5.38(dsh-mnemon@0.5.62))
+      dsh-mnemon-provider-holographic: 0.5.9(dsh-mnemon-source-memory-spaces@0.5.38(dsh-mnemon@0.5.62))
+      dsh-mnemon-provider-honcho: 0.5.6(dsh-mnemon-source-memory-spaces@0.5.38(dsh-mnemon@0.5.62))
+      dsh-mnemon-provider-mem0: 0.5.6(dsh-mnemon-source-memory-spaces@0.5.38(dsh-mnemon@0.5.62))
+      dsh-mnemon-provider-mnemon-native: 0.5.12(dsh-mnemon-source-memory-spaces@0.5.38(dsh-mnemon@0.5.62))
+      dsh-mnemon-provider-openviking: 0.5.12(dsh-mnemon-source-memory-spaces@0.5.38(dsh-mnemon@0.5.62))
+      dsh-mnemon-provider-retaindb: 0.5.8(dsh-mnemon-source-memory-spaces@0.5.38(dsh-mnemon@0.5.62))
+      dsh-mnemon-provider-supermemory: 0.5.7(dsh-mnemon-source-memory-spaces@0.5.38(dsh-mnemon@0.5.62))
+      dsh-mnemon-source-documents: 0.6.9(dsh-mnemon@0.5.62)
+      dsh-mnemon-source-memory-spaces: 0.5.38(dsh-mnemon@0.5.62)
+      dsh-mnemon-source-runtime: 0.5.28(dsh-mnemon@0.5.62)
+      dsh-mnemon-source-skills: 0.5.21(dsh-mnemon@0.5.62)
+      dsh-mnemon-strategy-auto-capture: 0.5.7(dsh-mnemon@0.5.62)
+      dsh-mnemon-strategy-default-three-tier: 0.5.17(dsh-mnemon@0.5.62)
+      dsh-mnemon-strategy-general: 0.5.5(dsh-mnemon@0.5.62)
+      dsh-mnemon-strategy-light-context: 0.5.8(dsh-mnemon@0.5.62)
+      dsh-mnemon-strategy-scoped: 0.5.7(dsh-mnemon@0.5.62)
       fflate: 0.8.3
       yaml: 2.9.1
       zod: 4.6.7
@@ -1934,7 +1937,7 @@ snapshots:
   dsh-plugin-subscriptions@0.9.17(@deepseek-ai/schemastery@3.19.0):
     dependencies:
       '@deepseek-ai/schemastery': 3.19.0
-      undici: 7.30.3
+      undici: 7.30.5
 
   dsh-rewind-plugin@0.26.0(@deepseek-ai/schemastery@3.19.0):
     optionalDependencies:
@@ -1958,10 +1961,10 @@ snapshots:
       - utf-8-validate
       - yauzl
 
-  dshmarket@1.86.0(@deepseek-ai/schemastery@3.19.0):
+  dshmarket@1.86.1(@deepseek-ai/schemastery@3.19.0):
     dependencies:
-      js-yaml: 4.3.2
-      undici: 7.30.3
+      js-yaml: 4.3.3
+      undici: 7.30.5
     optionalDependencies:
       '@deepseek-ai/schemastery': 3.19.0
 
@@ -2098,7 +2101,7 @@ snapshots:
 
   is-fullwidth-code-point@3.0.0: {}
 
-  js-yaml@4.3.2:
+  js-yaml@4.3.3:
     dependencies:
       argparse: 2.0.1
 
@@ -2150,6 +2153,8 @@ snapshots:
   ms@2.1.3: {}
 
   nodemailer@10.6.3: {}
+
+  nodemailer@10.6.4: {}
 
   on-exit-leak-free@2.1.2: {}
 
@@ -2329,7 +2334,7 @@ snapshots:
 
   undici@7.30.1: {}
 
-  undici@7.30.3: {}
+  undici@7.30.5: {}
 
   webdriver-bidi-protocol@1.0.2: {}
 
