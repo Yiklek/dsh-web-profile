@@ -20,7 +20,7 @@
     "dsh-llm-retry-settings": "github:Yiklek/dsh-llm-retry-settings",
     "dsh-mcp-panel": "github:Yiklek/dsh-mcp-panel#pkg",
     "dsh-mermaid": "^0.5.3",
-    "dsh-mnemon": "^0.5.60",
+    "dsh-mnemon": "^0.5.61",
     "dsh-openviking-service": "workspace:*",
     "dsh-plugin-subscriptions": "0.9.17",
     "dsh-rewind-plugin": "0.26.0",
