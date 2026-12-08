@@ -12,7 +12,7 @@
     "@mnemon-dev/mnemon": "^0.2.15",
     "@openviking/dsh-memory-plugin": "^1.0.1",
     "@tt-a1i/archify-dsh": "^1.2.0",
-    "@xmanrui/dsh-im": "^5.11.0",
+    "@xmanrui/dsh-im": "^5.12.0",
     "dsh-better-sidebar": "0.33.0",
     "dsh-complete-notify": "^0.6.2",
     "dsh-context": "^0.90.1",

@@ -18,8 +18,8 @@ importers:
         specifier: ^1.2.0
         version: 1.2.0
       '@xmanrui/dsh-im':
-        specifier: ^5.11.0
-        version: 5.11.0(debug@4.4.3)
+        specifier: ^5.12.0
+        version: 5.12.0(debug@4.4.3)
       dsh-better-sidebar:
         specifier: 0.33.0
         version: 0.33.0(@deepseek-ai/schemastery@3.19.0)
@@ -37,7 +37,7 @@ importers:
         version: https://codeload.github.com/Yiklek/dsh-llm-retry-settings/tar.gz/d035a3cae47d362e2961e739e1fa6c857e5a4b1b
       dsh-mcp-panel:
         specifier: github:Yiklek/dsh-mcp-panel#pkg
-        version: https://codeload.github.com/Yiklek/dsh-mcp-panel/tar.gz/7d02b3b622f0205978f3fda6d596886b965b3658(@deepseek-ai/schemastery@3.19.0)
+        version: https://codeload.github.com/Yiklek/dsh-mcp-panel/tar.gz/7d02b3b622f0205978f3fda6d596886b965b3658
       dsh-mermaid:
         specifier: ^0.5.3
         version: 0.5.3
@@ -55,7 +55,7 @@ importers:
         version: 0.26.0(@deepseek-ai/schemastery@3.19.0)
       dsh-slots-manager:
         specifier: github:Yiklek/dsh-slots-manager#pkg
-        version: https://codeload.github.com/Yiklek/dsh-slots-manager/tar.gz/82826d377736b507e3162524d9720deb020f4e21(@deepseek-ai/schemastery@3.19.0)
+        version: https://codeload.github.com/Yiklek/dsh-slots-manager/tar.gz/82826d377736b507e3162524d9720deb020f4e21
       dsh-univer-office:
         specifier: ^0.6.2
         version: 0.6.2(@deepseek-ai/schemastery@3.19.0)
@@ -471,8 +471,8 @@ packages:
   '@wecom/aibot-node-sdk@1.0.7':
     resolution: {integrity: sha512-51w+sTqunry6GD3HFvmuh0gArMSJDFE418vyvR1wMJHj1N6DaFuGD3HuaY2fazZs3mb9FWeQFX3+vU5t0Qhwmw==}
 
-  '@xmanrui/dsh-im@5.11.0':
-    resolution: {integrity: sha512-iVEpOxSRMXvTjednyAfU1zqIcwUyFVOE83yZDzpI0yy0nmNKqWCO7IViG8OP3D+wRpEvuli81T/AXN7HfLXhcQ==}
+  '@xmanrui/dsh-im@5.12.0':
+    resolution: {integrity: sha512-Hica+fHIfBrWWx+O0AXYOQKx98/6nyQ/co55umBe3tHUNOd7cqBQMFKht3sYmE3aP1A+qZY57ggmlzhRLuRn9w==}
     engines: {node: '>=22.19'}
     hasBin: true
 
@@ -686,11 +686,8 @@ packages:
     version: 0.1.0
     engines: {node: '>=22'}
     peerDependencies:
-      '@deepseek-ai/schemastery': '*'
       react: '*'
     peerDependenciesMeta:
-      '@deepseek-ai/schemastery':
-        optional: true
       react:
         optional: true
 
@@ -927,11 +924,8 @@ packages:
     resolution: {gitHosted: true, integrity: sha512-sSLXkZj1kVbJqpTyOXeRrXmOdpTvDSfgf1NMlOCmpZQa/8DU/snnLapqsdulG2CD/4190MMPGfu8D/3StJon3A==, tarball: https://codeload.github.com/Yiklek/dsh-slots-manager/tar.gz/82826d377736b507e3162524d9720deb020f4e21}
     version: 0.1.0
     peerDependencies:
-      '@deepseek-ai/schemastery': '*'
       react: '*'
     peerDependenciesMeta:
-      '@deepseek-ai/schemastery':
-        optional: true
       react:
         optional: true
 
@@ -1658,7 +1652,7 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@xmanrui/dsh-im@5.11.0(debug@4.4.3)':
+  '@xmanrui/dsh-im@5.12.0(debug@4.4.3)':
     dependencies:
       '@matrix-org/olm': 3.2.15
       '@tencent-connect/qqbot-connector': 1.2.0
@@ -1821,7 +1815,7 @@ snapshots:
 
   dsh-llm-retry-settings@https://codeload.github.com/Yiklek/dsh-llm-retry-settings/tar.gz/d035a3cae47d362e2961e739e1fa6c857e5a4b1b: {}
 
-  dsh-mcp-panel@https://codeload.github.com/Yiklek/dsh-mcp-panel/tar.gz/7d02b3b622f0205978f3fda6d596886b965b3658(@deepseek-ai/schemastery@3.19.0):
+  dsh-mcp-panel@https://codeload.github.com/Yiklek/dsh-mcp-panel/tar.gz/7d02b3b622f0205978f3fda6d596886b965b3658:
     dependencies:
       yaml: 2.9.1
     optionalDependencies:
@@ -1940,7 +1934,7 @@ snapshots:
     optionalDependencies:
       '@deepseek-ai/schemastery': 3.19.0
 
-  dsh-slots-manager@https://codeload.github.com/Yiklek/dsh-slots-manager/tar.gz/82826d377736b507e3162524d9720deb020f4e21(@deepseek-ai/schemastery@3.19.0):
+  dsh-slots-manager@https://codeload.github.com/Yiklek/dsh-slots-manager/tar.gz/82826d377736b507e3162524d9720deb020f4e21:
     optionalDependencies:
       '@deepseek-ai/schemastery': 3.19.0
 
