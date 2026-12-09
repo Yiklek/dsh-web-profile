@@ -128,9 +128,10 @@ test("web profile loads and settings show plugin sections", async ({
   // The built-in Settings UI should now be open with our plugin sections
   // mounted. These are the sections owned by this profile (our own plugins),
   // not a third-party plugin.
-  await expect(page.getByText("通用设置", { exact: true })).toBeVisible({
-    timeout: 10_000,
-  });
+  // The navigation button has the same label; target the content heading.
+  await expect(
+    page.getByRole("heading", { name: "通用设置", exact: true }),
+  ).toBeVisible({ timeout: 10_000 });
   // "Anchored 预设" is deliberately not asserted: that Settings section was
   // owned by the dsh-anchored-standard plugin, which this profile no longer
   // loads.
