@@ -16,7 +16,7 @@
     "dsh-better-sidebar": "0.33.0",
     "dsh-complete-notify": "^0.6.2",
     "dsh-context": "^0.94.0",
-    "dsh-free-search": "^1.0.11",
+    "dsh-free-search": "^1.1.2",
     "dsh-llm-retry-settings": "github:Yiklek/dsh-llm-retry-settings",
     "dsh-mcp-panel": "github:Yiklek/dsh-mcp-panel#pkg",
     "dsh-mermaid": "^0.5.3",
