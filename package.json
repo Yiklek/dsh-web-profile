@@ -22,7 +22,7 @@
     "dsh-mermaid": "^0.5.3",
     "dsh-mnemon": "^0.5.66",
     "dsh-openviking-service": "workspace:*",
-    "dsh-plugin-subscriptions": "0.10.0",
+    "dsh-plugin-subscriptions": "0.11.1",
     "dsh-rewind-plugin": "0.28.0",
     "dsh-slots-manager": "github:Yiklek/dsh-slots-manager#pkg",
     "dsh-univer-office": "^0.7.0",
