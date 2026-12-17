@@ -15,7 +15,7 @@
     "@xmanrui/dsh-im": "^5.13.0",
     "dsh-better-sidebar": "0.33.0",
     "dsh-complete-notify": "^0.6.2",
-    "dsh-context": "^0.94.0",
+    "dsh-context": "^0.95.3",
     "dsh-free-search": "^1.0.11",
     "dsh-llm-retry-settings": "github:Yiklek/dsh-llm-retry-settings",
     "dsh-mcp-panel": "github:Yiklek/dsh-mcp-panel#pkg",
