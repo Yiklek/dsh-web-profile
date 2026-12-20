@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@mnemon-dev/mnemon':
-        specifier: ^0.2.15
-        version: 0.2.15
+        specifier: ^1.0.0
+        version: 1.0.0
       '@openviking/dsh-memory-plugin':
         specifier: ^1.0.9
         version: 1.0.9
@@ -60,8 +60,8 @@ importers:
         specifier: ^0.8.1
         version: 0.8.1(@deepseek-ai/schemastery@3.20.1)
       dshmarket:
-        specifier: ^1.88.6
-        version: 1.88.6(@deepseek-ai/schemastery@3.20.1)
+        specifier: ^1.88.7
+        version: 1.88.7(@deepseek-ai/schemastery@3.20.1)
       yaml:
         specifier: ^2.9.1
         version: 2.9.1
@@ -247,38 +247,38 @@ packages:
   '@matrix-org/olm@3.2.15':
     resolution: {integrity: sha512-S7lOrndAK9/8qOtaTq/WhttJC/o4GAzdfK0MUPpo8ApzsJEC0QjtwrkC3KBXdFP1cD1MXi/mlKR7aaoVMKgs6Q==}
 
-  '@mnemon-dev/mnemon@0.2.15':
-    resolution: {integrity: sha512-rKGTB6/g/wXiqgjXmQ1hQM6k4Zn2RgCJR+41qnJn77/t6YS7Dv6arszWVPUkVAILMszyYg35cbn4xc0SkOiFZw==}
+  '@mnemon-dev/mnemon@1.0.0':
+    resolution: {integrity: sha512-2VLu+H+RyKFpmFget2wt8+w0ZY58Xw9Wi3KsblCS6p6rNFmBgaP4qgt1Jn8+GSewcOvXc6BXvE11FoYU79tL/A==}
     engines: {node: '>=22'}
     hasBin: true
 
-  '@mnemon-dev/mnemon@0.2.15-darwin-arm64':
-    resolution: {integrity: sha512-zqPCtZkYUW3sIA+bsf3C71aCQLvTlrZuyws6Sti/9FucHXD3qEO/MluCatgvm9KUwHKXEtbZnkZRuyhm8VOaVg==}
+  '@mnemon-dev/mnemon@1.0.0-darwin-arm64':
+    resolution: {integrity: sha512-YGnevBMwmP57DYequs4KQ2SHsdAx69NY/zd7xh9DTjwpx76Bq4VyqAKHqmSrJEy/sHbon7bGptCaacxsib2YWg==}
     cpu: [arm64]
     os: [darwin]
 
-  '@mnemon-dev/mnemon@0.2.15-darwin-x64':
-    resolution: {integrity: sha512-NI3O+OB8fC1nbRMc97QRiVye93lWAk9ovk7s/6Bz7ZLQ20P4DJZv3WJx2UzN4vTlvadTDJ8Incza2vCbu+a6MQ==}
+  '@mnemon-dev/mnemon@1.0.0-darwin-x64':
+    resolution: {integrity: sha512-e9mCX1+slmLN1pr313b/VQSLxvzyLUFUZyDOZ6ED0MHHK1qGDkuvEgM7t0f3CnapSLPF4G1mEvzghQ1PWlU30A==}
     cpu: [x64]
     os: [darwin]
 
-  '@mnemon-dev/mnemon@0.2.15-linux-arm64':
-    resolution: {integrity: sha512-c1zylleqwFl4U7LFa0yxXppu9O1Eg2inC3OGPZhkxVSWtgIeQNVFQzpl9/L1+mtMyio8cf0dyTbGrn5BSYiFSw==}
+  '@mnemon-dev/mnemon@1.0.0-linux-arm64':
+    resolution: {integrity: sha512-6fUBS4k4vhLFY/KsYoZz3SadXdwn5O2aj4KzPOiLJSDOj05QNehjNiRIRsNr5DGt91xZye9zz9tv7Ir93V2YHA==}
     cpu: [arm64]
     os: [linux]
 
-  '@mnemon-dev/mnemon@0.2.15-linux-x64':
-    resolution: {integrity: sha512-GmP7Iq3Nzjx7ImABwnFTQWNn4t/Fqx8FQ0i0eRWjSD9cMEmhFzqF9enNPzzqXrcfYDHWXujBqye2LBMHmD5NBQ==}
+  '@mnemon-dev/mnemon@1.0.0-linux-x64':
+    resolution: {integrity: sha512-5H2NDPWOQNacLoHLaAaX7kwd+nglM01thsHDamf0nukNJ5n9VkAawLJZOVT58TITgFXT+zvR0p5YDY5qoxQgxQ==}
     cpu: [x64]
     os: [linux]
 
-  '@mnemon-dev/mnemon@0.2.15-win32-arm64':
-    resolution: {integrity: sha512-ugK/5Ce0o9b+MCA89RJQS4tzgFeNgOtvNyy1ZN8WfmU089aQ5/CtpUX/e+ReZF7GfRd4YeeCJLGBEx7m7TGZYA==}
+  '@mnemon-dev/mnemon@1.0.0-win32-arm64':
+    resolution: {integrity: sha512-M8Imny5m5WGvOf2uLGhyVNI0W2IlIIz+pCQOUNQUjPP58PRHFsTs5Lm+bd/PA9TI8X/UttC+7eJsjFr1i09eaA==}
     cpu: [arm64]
     os: [win32]
 
-  '@mnemon-dev/mnemon@0.2.15-win32-x64':
-    resolution: {integrity: sha512-AzF61FHuWURwUDmG9eXMDaka4lMQquM6cnmSztMC5On2GOnPQxKX4kPPZ0+ZVQY2R5n5cK4lhkGbFzuMyGrKvA==}
+  '@mnemon-dev/mnemon@1.0.0-win32-x64':
+    resolution: {integrity: sha512-Of/lgg+etiEYA83QyXLz+ld/HpZI3GQPTY8aLRK1ROLzQt3ErXB0smTka9yqxfxsyrsPU0FZwCk7ruX4dsp1eg==}
     cpu: [x64]
     os: [win32]
 
@@ -957,8 +957,8 @@ packages:
       '@deepseek-ai/dsh-tools': ^0.3.0-rc.1
       '@deepseek-ai/schemastery': ^3.20.0
 
-  dshmarket@1.88.6:
-    resolution: {integrity: sha512-hp2heEVsa+UFhNHmJQczvzXXmiA3BzhtcERAFINADoQnC2PMlQ9aiMnw7aFk4f1UaMEX3p5Tguyt8QUrT2VNIg==}
+  dshmarket@1.88.7:
+    resolution: {integrity: sha512-g8bB/jfcr8AO6GaXcXOv4VW45PNcVxROJ5M7YAcm/75yWncziKRTLISNKoQLbcXAdA6zgWECfTd+9gsYjlYk6w==}
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.1
       '@deepseek-ai/dsh-settings': ^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1 || ^0.2.2-rc.1 || ^0.2.3-alpha.1 || ^0.3.0-alpha.1
@@ -1513,31 +1513,31 @@ snapshots:
 
   '@matrix-org/olm@3.2.15': {}
 
-  '@mnemon-dev/mnemon@0.2.15':
+  '@mnemon-dev/mnemon@1.0.0':
     optionalDependencies:
-      '@mnemon-dev/mnemon-darwin-arm64': '@mnemon-dev/mnemon@0.2.15-darwin-arm64'
-      '@mnemon-dev/mnemon-darwin-x64': '@mnemon-dev/mnemon@0.2.15-darwin-x64'
-      '@mnemon-dev/mnemon-linux-arm64': '@mnemon-dev/mnemon@0.2.15-linux-arm64'
-      '@mnemon-dev/mnemon-linux-x64': '@mnemon-dev/mnemon@0.2.15-linux-x64'
-      '@mnemon-dev/mnemon-win32-arm64': '@mnemon-dev/mnemon@0.2.15-win32-arm64'
-      '@mnemon-dev/mnemon-win32-x64': '@mnemon-dev/mnemon@0.2.15-win32-x64'
+      '@mnemon-dev/mnemon-darwin-arm64': '@mnemon-dev/mnemon@1.0.0-darwin-arm64'
+      '@mnemon-dev/mnemon-darwin-x64': '@mnemon-dev/mnemon@1.0.0-darwin-x64'
+      '@mnemon-dev/mnemon-linux-arm64': '@mnemon-dev/mnemon@1.0.0-linux-arm64'
+      '@mnemon-dev/mnemon-linux-x64': '@mnemon-dev/mnemon@1.0.0-linux-x64'
+      '@mnemon-dev/mnemon-win32-arm64': '@mnemon-dev/mnemon@1.0.0-win32-arm64'
+      '@mnemon-dev/mnemon-win32-x64': '@mnemon-dev/mnemon@1.0.0-win32-x64'
 
-  '@mnemon-dev/mnemon@0.2.15-darwin-arm64':
+  '@mnemon-dev/mnemon@1.0.0-darwin-arm64':
     optional: true
 
-  '@mnemon-dev/mnemon@0.2.15-darwin-x64':
+  '@mnemon-dev/mnemon@1.0.0-darwin-x64':
     optional: true
 
-  '@mnemon-dev/mnemon@0.2.15-linux-arm64':
+  '@mnemon-dev/mnemon@1.0.0-linux-arm64':
     optional: true
 
-  '@mnemon-dev/mnemon@0.2.15-linux-x64':
+  '@mnemon-dev/mnemon@1.0.0-linux-x64':
     optional: true
 
-  '@mnemon-dev/mnemon@0.2.15-win32-arm64':
+  '@mnemon-dev/mnemon@1.0.0-win32-arm64':
     optional: true
 
-  '@mnemon-dev/mnemon@0.2.15-win32-x64':
+  '@mnemon-dev/mnemon@1.0.0-win32-x64':
     optional: true
 
   '@openviking/dsh-memory-plugin@1.0.9': {}
@@ -1986,7 +1986,7 @@ snapshots:
       - utf-8-validate
       - yauzl
 
-  dshmarket@1.88.6(@deepseek-ai/schemastery@3.20.1):
+  dshmarket@1.88.7(@deepseek-ai/schemastery@3.20.1):
     dependencies:
       js-yaml: 4.3.3
       undici: 7.30.5
