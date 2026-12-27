@@ -21,17 +21,17 @@ importers:
         specifier: ^5.16.1
         version: 5.16.1(debug@4.4.3)
       dsh-better-sidebar:
-        specifier: 0.36.0
-        version: 0.36.0(@deepseek-ai/schemastery@3.21.0)
+        specifier: 0.37.0
+        version: 0.37.0(@deepseek-ai/schemastery@3.21.0)
       dsh-complete-notify:
         specifier: ^0.6.2
         version: 0.6.2
       dsh-context:
-        specifier: ^0.101.0
-        version: 0.101.0(@deepseek-ai/schemastery@3.21.0)
+        specifier: ^0.101.1
+        version: 0.101.1(@deepseek-ai/schemastery@3.21.0)
       dsh-free-search:
-        specifier: ^1.6.3
-        version: 1.6.3(@deepseek-ai/schemastery@3.21.0)
+        specifier: ^1.6.7
+        version: 1.6.7(@deepseek-ai/schemastery@3.21.0)
       dsh-llm-retry-settings:
         specifier: github:Yiklek/dsh-llm-retry-settings
         version: https://codeload.github.com/Yiklek/dsh-llm-retry-settings/tar.gz/d035a3cae47d362e2961e739e1fa6c857e5a4b1b
@@ -42,8 +42,8 @@ importers:
         specifier: ^0.6.0
         version: 0.6.0
       dsh-mnemon:
-        specifier: ^1.0.7
-        version: 1.0.7
+        specifier: ^1.0.8
+        version: 1.0.8
       dsh-openviking-service:
         specifier: workspace:*
         version: link:packages/openviking-service
@@ -576,26 +576,26 @@ packages:
   dingtalk-stream@2.1.4:
     resolution: {integrity: sha512-rgQbXLGWfASuB9onFcqXTnRSj4ZotimhBOnzrB4kS19AaU9lshXiuofs1GAYcKh5uzPWCAuEs3tMtiadTQWP4A==}
 
-  dsh-better-sidebar@0.36.0:
-    resolution: {integrity: sha512-/AQvbWJmKMkCLJuyw7N1m8hpq9SOz1tL/P1a0ExYrHFkllcwJZ8DhLMOLDfqFLx57/4EzUoiZnQoALV6F33enQ==}
-    engines: {dsh: '>=0.3.0-rc.1 <0.4.0', node: '>=20'}
+  dsh-better-sidebar@0.37.0:
+    resolution: {integrity: sha512-075mhJt7zeXyOoms9l2d2UDyhLfHEs9SQ1VceZkiX7rCHEFm/kNqoorRXJkxOqkelliyGpFHai5yt2tqN5fR3w==}
+    engines: {dsh: '>=0.4.0-rc.1 <0.5.0', node: ^24.22.3 || >=26.13.1}
     peerDependencies:
-      '@deepseek-ai/cordis': ^4.2.0
-      '@deepseek-ai/dsh-agent': ^0.3.0-rc.1
-      '@deepseek-ai/dsh-client-locale': ^0.3.0-rc.1
-      '@deepseek-ai/dsh-client-ui-conversation': ^0.3.0-rc.1
-      '@deepseek-ai/dsh-client-ui-input-trigger': ^0.3.0-rc.1
-      '@deepseek-ai/dsh-client-ui-primitives': ^0.3.0-rc.1
-      '@deepseek-ai/dsh-client-ui-settings': ^0.3.0-rc.1
-      '@deepseek-ai/dsh-client-ui-sidebar-right': ^0.3.0-rc.1
-      '@deepseek-ai/dsh-client-ui-slots': ^0.3.0-rc.1
-      '@deepseek-ai/dsh-host-webserver': ^0.3.0-rc.1
-      '@deepseek-ai/dsh-llm': ^0.3.0-rc.1
-      '@deepseek-ai/dsh-session': ^0.3.0-rc.1
-      '@deepseek-ai/dsh-settings': ^0.3.0-rc.1
-      '@deepseek-ai/dsh-subagent': ^0.3.0-rc.1
-      '@deepseek-ai/dsh-tools': ^0.3.0-rc.1
-      '@deepseek-ai/schemastery': '>=3.20.0 <4'
+      '@deepseek-ai/cordis': ^4.3.0
+      '@deepseek-ai/dsh-agent': ^0.4.0-rc.1
+      '@deepseek-ai/dsh-client-locale': ^0.4.0-rc.1
+      '@deepseek-ai/dsh-client-ui-conversation': ^0.4.0-rc.1
+      '@deepseek-ai/dsh-client-ui-input-trigger': ^0.4.0-rc.1
+      '@deepseek-ai/dsh-client-ui-primitives': ^0.4.0-rc.1
+      '@deepseek-ai/dsh-client-ui-settings': ^0.4.0-rc.1
+      '@deepseek-ai/dsh-client-ui-sidebar-right': ^0.4.0-rc.1
+      '@deepseek-ai/dsh-client-ui-slots': ^0.4.0-rc.1
+      '@deepseek-ai/dsh-host-webserver': ^0.4.0-rc.1
+      '@deepseek-ai/dsh-llm': ^0.4.0-rc.1
+      '@deepseek-ai/dsh-session': ^0.4.0-rc.1
+      '@deepseek-ai/dsh-settings': ^0.4.0-rc.1
+      '@deepseek-ai/dsh-subagent': ^0.4.0-rc.1
+      '@deepseek-ai/dsh-tools': ^0.4.0-rc.1
+      '@deepseek-ai/schemastery': '>=3.21.0 <4'
       react: ^18.2.0 || ^19.0.0
       react-dom: ^18.2.0 || ^19.0.0
     peerDependenciesMeta:
@@ -608,8 +608,8 @@ packages:
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.1
 
-  dsh-context@0.101.0:
-    resolution: {integrity: sha512-hFZLJ26VI/W0KMbVJc7nZYVj6aSaLquXRmEX1k55EdCkqNVUVfuU/tYeeoTDlYQ9yYXh9p3qwWq2TNx6l+lyJQ==}
+  dsh-context@0.101.1:
+    resolution: {integrity: sha512-IBGgAHnHUOm8o7gMPG4JyhOHAvBgg7yiTwut7efCJwb4vDJbrQSaOxp8JTW3n7Bfx6UR/AzmYQRcfdEkL166DQ==}
     engines: {dsh: '>=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.3.0-rc.5 || >=0.4.0-rc.1', node: ^22.19.0 || >=24.0.0}
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.4
@@ -626,8 +626,8 @@ packages:
       react-dom:
         optional: true
 
-  dsh-free-search@1.6.3:
-    resolution: {integrity: sha512-jDMb+NkrOWSX8AnzkXWt2qaY1c+6oH5AnRBMpBIZcfzO+PUMlJke/eIObwV0Dm44RNaJukzJgKa52jqWJ/xlrQ==}
+  dsh-free-search@1.6.7:
+    resolution: {integrity: sha512-c3mo0Ics7U4t4qBehObSso0KunENdRxPj7nNV+rVc+2YSQ7iYuwuZ7bi4+mijPU8H2t4kNYoja9PkxaFwbwY4A==}
     engines: {dsh: '>=0.2.1-rc.2 <0.5.0-0', node: '>=22'}
     hasBin: true
     peerDependencies:
@@ -695,8 +695,8 @@ packages:
       react-dom:
         optional: true
 
-  dsh-mnemon-provider-byterover@0.5.14:
-    resolution: {integrity: sha512-w/sgKBrZ1kWPot+6sBqjaNbrdPd/Wvl/8z73aMtKkJ1gsLORa2I9O85tiiykmpeg7Pw6xuQYZize4+amDNs/cA==}
+  dsh-mnemon-provider-byterover@0.5.15:
+    resolution: {integrity: sha512-l27QwM975Nbc03ACpOGXEVWz6xQXYNLhzdTOP46GIxGYVW/3ns72JOTXXD7RIbpxCpPx2VNTk12K3mZYifNjPg==}
     engines: {node: '>=20'}
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
@@ -791,8 +791,8 @@ packages:
       react:
         optional: true
 
-  dsh-mnemon-source-runtime@0.5.31:
-    resolution: {integrity: sha512-yBHrMXkndYXmgbhYaWdi8LczlNcEDTyXC/WfK16yF9oYKCC5VfSYUVV+9dn0xKmTTeaFLbH39YiTSyRNs1U6ZQ==}
+  dsh-mnemon-source-runtime@0.5.32:
+    resolution: {integrity: sha512-kWJMAmRpUbPinQ2pz9JapKx1lFjxJsepe2KdXYh+PZkXYFSb4qpI9EJP0JdT/om/jte6okZB/3jWjCd0Ph7s6A==}
     engines: {node: '>=20'}
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
@@ -848,9 +848,9 @@ packages:
       '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
       dsh-mnemon: ^0.5.17 || ^1.0.0
 
-  dsh-mnemon@1.0.7:
-    resolution: {integrity: sha512-NQgXwre2x8Cc4I95nlpZ90l/mang5Q5870hifIZIBNYjoF9XMfN19PiHGiT7Q6fZRWX3vwKH7IQ+cv98tJ26Xw==}
-    engines: {dsh: '>=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0 || 0.4.0-alpha.1', node: '>=20'}
+  dsh-mnemon@1.0.8:
+    resolution: {integrity: sha512-eu9FXvzIG92oYuGjCFXJ9ll6QxNYxLgTcWkyPme5h8+ax+m+adjeR61FBUQ/xvQt+xKHCy6eHgoDgcoRVinrEw==}
+    engines: {dsh: '>=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0 || 0.4.0-alpha.1 || 0.4.0-rc.1', node: '>=20'}
     hasBin: true
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.4 || >=4.2.0-alpha.1 <5.0.0-0
@@ -1779,7 +1779,7 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  dsh-better-sidebar@0.36.0(@deepseek-ai/schemastery@3.21.0):
+  dsh-better-sidebar@0.37.0(@deepseek-ai/schemastery@3.21.0):
     dependencies:
       '@deepseek-ai/schemastery': 3.21.0
       ws: 8.23.4
@@ -1789,12 +1789,12 @@ snapshots:
 
   dsh-complete-notify@0.6.2: {}
 
-  dsh-context@0.101.0(@deepseek-ai/schemastery@3.21.0):
+  dsh-context@0.101.1(@deepseek-ai/schemastery@3.21.0):
     dependencies:
       '@deepseek-ai/schemastery': 3.21.0
       zod: 4.6.7
 
-  dsh-free-search@1.6.3(@deepseek-ai/schemastery@3.21.0):
+  dsh-free-search@1.6.7(@deepseek-ai/schemastery@3.21.0):
     optionalDependencies:
       '@deepseek-ai/schemastery': 3.21.0
 
@@ -1810,110 +1810,110 @@ snapshots:
 
   dsh-mneko@1.1.2: {}
 
-  dsh-mnemon-provider-byterover@0.5.14(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.7)):
+  dsh-mnemon-provider-byterover@0.5.15(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.8)):
     dependencies:
-      dsh-mnemon-source-memory-spaces: 0.5.46(dsh-mnemon@1.0.7)
+      dsh-mnemon-source-memory-spaces: 0.5.46(dsh-mnemon@1.0.8)
 
-  dsh-mnemon-provider-hindsight@0.5.11(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.7)):
+  dsh-mnemon-provider-hindsight@0.5.11(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.8)):
     dependencies:
-      dsh-mnemon-source-memory-spaces: 0.5.46(dsh-mnemon@1.0.7)
+      dsh-mnemon-source-memory-spaces: 0.5.46(dsh-mnemon@1.0.8)
 
-  dsh-mnemon-provider-holographic@0.5.12(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.7)):
+  dsh-mnemon-provider-holographic@0.5.12(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.8)):
     dependencies:
-      dsh-mnemon-source-memory-spaces: 0.5.46(dsh-mnemon@1.0.7)
+      dsh-mnemon-source-memory-spaces: 0.5.46(dsh-mnemon@1.0.8)
 
-  dsh-mnemon-provider-honcho@0.5.8(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.7)):
+  dsh-mnemon-provider-honcho@0.5.8(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.8)):
     dependencies:
-      dsh-mnemon-source-memory-spaces: 0.5.46(dsh-mnemon@1.0.7)
+      dsh-mnemon-source-memory-spaces: 0.5.46(dsh-mnemon@1.0.8)
 
-  dsh-mnemon-provider-mem0@0.5.8(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.7)):
+  dsh-mnemon-provider-mem0@0.5.8(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.8)):
     dependencies:
-      dsh-mnemon-source-memory-spaces: 0.5.46(dsh-mnemon@1.0.7)
+      dsh-mnemon-source-memory-spaces: 0.5.46(dsh-mnemon@1.0.8)
 
-  dsh-mnemon-provider-mnemon-native@0.5.13(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.7)):
+  dsh-mnemon-provider-mnemon-native@0.5.13(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.8)):
     dependencies:
-      dsh-mnemon-source-memory-spaces: 0.5.46(dsh-mnemon@1.0.7)
+      dsh-mnemon-source-memory-spaces: 0.5.46(dsh-mnemon@1.0.8)
 
-  dsh-mnemon-provider-openviking@0.5.14(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.7)):
+  dsh-mnemon-provider-openviking@0.5.14(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.8)):
     dependencies:
-      dsh-mnemon-source-memory-spaces: 0.5.46(dsh-mnemon@1.0.7)
+      dsh-mnemon-source-memory-spaces: 0.5.46(dsh-mnemon@1.0.8)
 
-  dsh-mnemon-provider-retaindb@0.5.10(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.7)):
+  dsh-mnemon-provider-retaindb@0.5.10(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.8)):
     dependencies:
-      dsh-mnemon-source-memory-spaces: 0.5.46(dsh-mnemon@1.0.7)
+      dsh-mnemon-source-memory-spaces: 0.5.46(dsh-mnemon@1.0.8)
 
-  dsh-mnemon-provider-supermemory@0.5.9(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.7)):
+  dsh-mnemon-provider-supermemory@0.5.9(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.8)):
     dependencies:
-      dsh-mnemon-source-memory-spaces: 0.5.46(dsh-mnemon@1.0.7)
+      dsh-mnemon-source-memory-spaces: 0.5.46(dsh-mnemon@1.0.8)
 
-  dsh-mnemon-source-documents@0.6.14(dsh-mnemon@1.0.7):
+  dsh-mnemon-source-documents@0.6.14(dsh-mnemon@1.0.8):
     dependencies:
       '@deepseek-ai/schemastery': 3.21.0
-      dsh-mnemon: 1.0.7
+      dsh-mnemon: 1.0.8
 
-  dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.7):
+  dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.8):
     dependencies:
       '@deepseek-ai/schemastery': 3.21.0
-      dsh-mnemon: 1.0.7
+      dsh-mnemon: 1.0.8
 
-  dsh-mnemon-source-mneko@0.1.2(dsh-mnemon@1.0.7):
+  dsh-mnemon-source-mneko@0.1.2(dsh-mnemon@1.0.8):
     dependencies:
-      dsh-mnemon: 1.0.7
+      dsh-mnemon: 1.0.8
 
-  dsh-mnemon-source-runtime@0.5.31(dsh-mnemon@1.0.7):
+  dsh-mnemon-source-runtime@0.5.32(dsh-mnemon@1.0.8):
     dependencies:
       '@deepseek-ai/schemastery': 3.21.0
-      dsh-mnemon: 1.0.7
+      dsh-mnemon: 1.0.8
 
-  dsh-mnemon-source-skills@0.6.5(dsh-mnemon@1.0.7):
+  dsh-mnemon-source-skills@0.6.5(dsh-mnemon@1.0.8):
     dependencies:
-      dsh-mnemon: 1.0.7
+      dsh-mnemon: 1.0.8
       yaml: 2.9.1
 
-  dsh-mnemon-strategy-auto-capture@0.5.11(dsh-mnemon@1.0.7):
+  dsh-mnemon-strategy-auto-capture@0.5.11(dsh-mnemon@1.0.8):
     dependencies:
-      dsh-mnemon: 1.0.7
+      dsh-mnemon: 1.0.8
 
-  dsh-mnemon-strategy-default-three-tier@0.5.22(dsh-mnemon@1.0.7):
+  dsh-mnemon-strategy-default-three-tier@0.5.22(dsh-mnemon@1.0.8):
     dependencies:
-      dsh-mnemon: 1.0.7
+      dsh-mnemon: 1.0.8
 
-  dsh-mnemon-strategy-general@0.5.9(dsh-mnemon@1.0.7):
+  dsh-mnemon-strategy-general@0.5.9(dsh-mnemon@1.0.8):
     dependencies:
-      dsh-mnemon: 1.0.7
+      dsh-mnemon: 1.0.8
 
-  dsh-mnemon-strategy-light-context@0.5.11(dsh-mnemon@1.0.7):
+  dsh-mnemon-strategy-light-context@0.5.11(dsh-mnemon@1.0.8):
     dependencies:
-      dsh-mnemon: 1.0.7
+      dsh-mnemon: 1.0.8
 
-  dsh-mnemon-strategy-scoped@0.5.11(dsh-mnemon@1.0.7):
+  dsh-mnemon-strategy-scoped@0.5.11(dsh-mnemon@1.0.8):
     dependencies:
-      dsh-mnemon: 1.0.7
+      dsh-mnemon: 1.0.8
 
-  dsh-mnemon@1.0.7:
+  dsh-mnemon@1.0.8:
     dependencies:
       '@deepseek-ai/cosmokit': 1.11.0
       '@deepseek-ai/schemastery': 3.21.0
       dsh-mneko: 1.1.2
-      dsh-mnemon-provider-byterover: 0.5.14(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.7))
-      dsh-mnemon-provider-hindsight: 0.5.11(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.7))
-      dsh-mnemon-provider-holographic: 0.5.12(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.7))
-      dsh-mnemon-provider-honcho: 0.5.8(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.7))
-      dsh-mnemon-provider-mem0: 0.5.8(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.7))
-      dsh-mnemon-provider-mnemon-native: 0.5.13(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.7))
-      dsh-mnemon-provider-openviking: 0.5.14(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.7))
-      dsh-mnemon-provider-retaindb: 0.5.10(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.7))
-      dsh-mnemon-provider-supermemory: 0.5.9(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.7))
-      dsh-mnemon-source-documents: 0.6.14(dsh-mnemon@1.0.7)
-      dsh-mnemon-source-memory-spaces: 0.5.46(dsh-mnemon@1.0.7)
-      dsh-mnemon-source-mneko: 0.1.2(dsh-mnemon@1.0.7)
-      dsh-mnemon-source-runtime: 0.5.31(dsh-mnemon@1.0.7)
-      dsh-mnemon-source-skills: 0.6.5(dsh-mnemon@1.0.7)
-      dsh-mnemon-strategy-auto-capture: 0.5.11(dsh-mnemon@1.0.7)
-      dsh-mnemon-strategy-default-three-tier: 0.5.22(dsh-mnemon@1.0.7)
-      dsh-mnemon-strategy-general: 0.5.9(dsh-mnemon@1.0.7)
-      dsh-mnemon-strategy-light-context: 0.5.11(dsh-mnemon@1.0.7)
-      dsh-mnemon-strategy-scoped: 0.5.11(dsh-mnemon@1.0.7)
+      dsh-mnemon-provider-byterover: 0.5.15(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.8))
+      dsh-mnemon-provider-hindsight: 0.5.11(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.8))
+      dsh-mnemon-provider-holographic: 0.5.12(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.8))
+      dsh-mnemon-provider-honcho: 0.5.8(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.8))
+      dsh-mnemon-provider-mem0: 0.5.8(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.8))
+      dsh-mnemon-provider-mnemon-native: 0.5.13(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.8))
+      dsh-mnemon-provider-openviking: 0.5.14(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.8))
+      dsh-mnemon-provider-retaindb: 0.5.10(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.8))
+      dsh-mnemon-provider-supermemory: 0.5.9(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@1.0.8))
+      dsh-mnemon-source-documents: 0.6.14(dsh-mnemon@1.0.8)
+      dsh-mnemon-source-memory-spaces: 0.5.46(dsh-mnemon@1.0.8)
+      dsh-mnemon-source-mneko: 0.1.2(dsh-mnemon@1.0.8)
+      dsh-mnemon-source-runtime: 0.5.32(dsh-mnemon@1.0.8)
+      dsh-mnemon-source-skills: 0.6.5(dsh-mnemon@1.0.8)
+      dsh-mnemon-strategy-auto-capture: 0.5.11(dsh-mnemon@1.0.8)
+      dsh-mnemon-strategy-default-three-tier: 0.5.22(dsh-mnemon@1.0.8)
+      dsh-mnemon-strategy-general: 0.5.9(dsh-mnemon@1.0.8)
+      dsh-mnemon-strategy-light-context: 0.5.11(dsh-mnemon@1.0.8)
+      dsh-mnemon-strategy-scoped: 0.5.11(dsh-mnemon@1.0.8)
       fflate: 0.8.4
       yaml: 2.9.1
       zod: 4.6.7
